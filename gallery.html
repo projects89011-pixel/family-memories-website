@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | Forever Together</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header><a class="brand" href="index.html">♥ Forever Together</a>
+        <nav><a href="index.html" class="">Home</a><a href="gallery.html" class="active">Gallery</a><a href="story.html"
+                class="">Our Story</a><a href="family.html" class="">Family</a><a href="messages.html" class="">Memory
+                Wall</a></nav>
+    </header>
+    <main>
+        <section class="banner"><span class="eyebrow">Our family album</span>
+            <h1>Our photo album</h1>
+            <p>Click any photograph to see it larger.</p>
+        </section>
+        <section class="section">
+            <div class="filters"><button data-filter="all" class="selected">All</button><button data-filter="family"
+                    class="">Family</button><button data-filter="celebrations" class="">Celebrations</button><button
+                    data-filter="travel" class="">Travel</button></div>
+            <div class="grid">
+                <article class="card" data-category="family"><img class=photo tabindex=0
+                        src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=720&q=75"
+                        alt="Together at home" loading="lazy">
+                    <h3>Together at home</h3>
+                    <p>Our favorite people.</p>
+                </article>
+                <article class="card" data-category="family"><img class=photo tabindex=0
+                        src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=720&q=75"
+                        alt="Family time" loading="lazy">
+                    <h3>Family time</h3>
+                    <p>Love in the little things.</p>
+                </article>
+                <article class="card" data-category="family"><img class=photo tabindex=0
+                        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=720&q=75"
+                        alt="Group memories" loading="lazy">
+                    <h3>Group memories</h3>
+                    <p>Laughter worth keeping.</p>
+                </article>
+                <article class="card" data-category="celebrations"><img class=photo tabindex=0
+                        src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=720&q=75"
+                        alt="Special occasions" loading="lazy">
+                    <h3>Special occasions</h3>
+                    <p>A reason to celebrate.</p>
+                </article>
+                <article class="card" data-category="travel"><img class=photo tabindex=0
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=720&q=75"
+                        alt="Weekend escape" loading="lazy">
+                    <h3>Weekend escape</h3>
+                    <p>Making memories outdoors.</p>
+                </article>
+                <article class="card" data-category="travel"><img class=photo tabindex=0
+                        src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=720&q=75"
+                        alt="Happy days" loading="lazy">
+                    <h3>Happy days</h3>
+                    <p>Together wherever we go.</p>
+                </article>
+                <article class="card" data-category="family"><img class="photo" tabindex="0"
+                        src="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&amp;fit=crop&amp;w=720&amp;q=75"
+                        alt="Family portraits" loading="lazy" decoding="async" width="720" height="480">
+                    <h3>Family portraits</h3>
+                    <p>A moment to treasure.</p>
+                </article>
+                <article class="card" data-category="family"><img class="photo" tabindex="0"
+                        src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&amp;fit=crop&amp;w=720&amp;q=75"
+                        alt="Sunday together" loading="lazy" decoding="async" width="720" height="480">
+                    <h3>Sunday together</h3>
+                    <p>Home is wherever we are together.</p>
+                </article>
+                <article class="card" data-category="celebrations"><img class="photo" tabindex="0"
+                        src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&amp;fit=crop&amp;w=720&amp;q=75"
+                        alt="Celebration table" loading="lazy" decoding="async" width="720" height="480">
+                    <h3>Celebration table</h3>
+                    <p>Sharing joy and good food.</p>
+                </article>
+                <article class="card" data-category="celebrations"><img class="photo" tabindex="0"
+                        src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&amp;fit=crop&amp;w=720&amp;q=75"
+                        alt="Birthday smiles" loading="lazy" decoding="async" width="720" height="480">
+                    <h3>Birthday smiles</h3>
+                    <p>Another year of beautiful memories.</p>
+                </article>
+                <article class="card" data-category="travel"><img class="photo" tabindex="0"
+                        src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&amp;fit=crop&amp;w=720&amp;q=75"
+                        alt="Nature getaway" loading="lazy" decoding="async" width="720" height="480">
+                    <h3>Nature getaway</h3>
+                    <p>A little adventure together.</p>
+                </article>
+                <article class="card" data-category="travel"><img class="photo" tabindex="0"
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&amp;fit=crop&amp;w=720&amp;q=75"
+                        alt="Outdoor adventures" loading="lazy" decoding="async" width="720" height="480">
+                    <h3>Outdoor adventures</h3>
+                    <p>The places we remember.</p>
+                </article>
+            </div>
+        </section>
+        <dialog><button onclick="this.parentElement.close()">Close ×</button><img alt=""></dialog>
+    </main>
+    <footer>Made with love ♥ &nbsp; | &nbsp; Our family, our forever.</footer><button class="music">♫ Play
+        music</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

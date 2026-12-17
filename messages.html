@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Memory Wall | Forever Together</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header><a class="brand" href="index.html">♥ Forever Together</a>
+        <nav><a href="index.html" class="">Home</a><a href="gallery.html" class="">Gallery</a><a href="story.html"
+                class="">Our Story</a><a href="family.html" class="">Family</a><a href="messages.html"
+                class="active">Memory Wall</a></nav>
+    </header>
+    <main>
+        <section class="banner"><span class="eyebrow">Our family album</span>
+            <h1>Words from the heart</h1>
+            <p>Leave a little memory for yourself to revisit.</p>
+        </section>
+        <section class="section">
+            <form><label>Your name<input name="name" required maxlength="60"
+                        placeholder="Enter your name"></label><label>Your memory<textarea name="message" required
+                        maxlength="1000" rows="5"
+                        placeholder="A moment I will never forget..."></textarea></label><button>Save memory ♥</button>
+                <p id="status" role="status"></p>
+                <p>Messages are stored in this browser, not shared online.</p>
+            </form>
+            <h2>Our memory wall</h2>
+            <div class="grid" id="notes"></div>
+        </section>
+    </main>
+    <footer>Made with love ♥ &nbsp; | &nbsp; Our family, our forever.</footer><button class="music">♫ Play
+        music</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
